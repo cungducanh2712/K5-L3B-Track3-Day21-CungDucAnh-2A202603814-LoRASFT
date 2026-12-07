@@ -4,7 +4,7 @@ Tên nhóm: Cá nhân · Lớp: L3B · Repo: K5-L3B-Track3-Day21-CungDucAnh-2A20
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Cung Đức Anh (trưởng nhóm) | 2A202603814 | Làm toàn bộ bài (CP1–CP4) | chưa |
+| 1 | Cung Đức Anh (trưởng nhóm) | 2A202603814 | Làm toàn bộ bài (CP1–CP4) | có |
 
 # Cá nhân
 
